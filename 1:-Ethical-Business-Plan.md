@@ -22,6 +22,31 @@ Here at Eco-Driveve, we strive to achieve many values and goals every day. One o
 Our primary objective at EcoDrive is to achieve seamless integration of our AI system into our users' vehicles to improve driving quality, overall car lifespan, fuel economy, and reducing emissions. This goal presents several challenges, especially for car manufacturers, due to the variety of software systems across different vehicle brands. To address this, EcoDrive will collaborate with the top 10 most popular car brands in the U.S., ensuring our app and plugin are flexible enough to be used with a broad range of vehicle operating systems. This partnership will help standardize our integration process, making it easier for manufacturers to adapt to our technology. Car manufacturers will continuously experience the effects of our system as drivers actively use their vehicles. While this constant adjustment could present difficulties, such as operation changes within the vehicle company itself, it also offers valuable insights. Manufacturers can gain incredibly important data on their vehicles’ performance limits, helping them improve their hardware and software systems over time. Our company aims to provide car manufacturers with impactful data that identifies at least 15% more performance inefficiencies compared to standard diagnostic tools within the first year of experimentation.
 
 ## 1.C.1.2 Metric(s) with Experiment(s)
+To measure the success of EcoDrive’s integration, we will look into our stakeholders to evaluate our progress and observe our findings. Starting with car manufacturers, we will begin by working with the top 10 vehicle companies in the U.S. to conduct extensive stress tests on their cars. Our goal is to identify at least 15% more inefficiencies compared to existing diagnostic tools. To achieve this, we will design a thorough set of experiments that include:
+
+* Performance Testing: Comparing vehicle efficiency with and without EcoDrive to track improvements in fuel economy, emissions, and overall performance.
+* Dynamic Tests: Evaluating EcoDrive’s ability to adjust in various road and weather conditions to tackle different environments in the U.S.
+* Crash Simulations: Running simulations on our base AI model to identify potential safety risks and improve system responses in dangerous situations.
+* Driving Behavior Analysis: Simulate both aggressive and defensive driving patterns to understand vehicle limitations and improve EcoDrive’s adaptability.
+* Data Excess Tests: Overload the vehicle plugin with excessive data to identify and filter out unessential or risky information, ensuring our system stays efficient and stable.
+
+To assess the 15% improvement mark, we will use the data from these experiments to help advance the performance of car manufacturers. For example, if we notice that during performance testing, certain car parts lasted longer with the use of our app and plugin, this implies an improvement in that area.
+
+To track our goal of reducing emissions by at least 10% in EcoDrive-equipped vehicles compared to standard cars, we will prioritize transparency with environmental agencies. Our detailed testing data from car manufacturers will be shared with agencies like the EPA. As more users use EcoDrive, we will anonymize and aggregate real-world data to create yearly reports that show our system’s environmental impact. To assess the 10% reduction in emissions, we will compare the vehicle's emissions before and after using the app. To further demonstrate the credibility of our data, we will collaborate with car manufacturers and third-party testers to validate our findings. Additionally, partnering with the EPA could allow us to test new industry technologies and contribute valuable insights for future policies. To assess the 10% reduction in emissions, we will compare the vehicle's emissions before and after using the app. If the vehicle shows improved fuel efficiency over time, we will consider this evidence that emissions are being lowered since the more fuel-efficient a vehicle is, the fewer emissions it spits out into the environment.
+
+Additionally, to ensure our system meets user expectations, we will distribute customer surveys designed to provide detailed feedback. Survey participants will be selected based on location, climate, driving habits, and length of EcoDrive use to gather diverse insights. Questions will include:
+
+* How long have you been using EcoDrive?
+* On a scale of 1 to 10, how improved is your driving experience? (1 = no change, 10 = major improvement)
+* How has your vehicle’s fuel economy changed since using EcoDrive?
+* What features would you like to see added in the future?
+* Would you recommend EcoDrive to others?
+* If you could improve one feature, what would it be?
+
+This feedback will guide our improvements during our first year, helping us achieve our goal of a 20% increase in user satisfaction among EcoDrive users. This percentage of satisfaction will be assessed based on the scores given by the users. If we see high ratings for improved experience and fuel economy, we can consider that as an increased user experience and satisfaction.
+
+Finally, to promote engagement and financial accessibility, we will introduce incentive programs for both new and existing users. This will include referral codes, social media campaigns, and interactive app features such as performance reports and usage milestones. Users may receive rewards like free subscription months, early access to new features, or discounts for sharing anonymized data that improves EcoDrive’s performance. By combining these efforts, we aim to maintain strong customer engagement and demonstrate consistent improvements in vehicle performance, emissions reduction, and user satisfaction.
+
 
 
 ## 1.C.1.3 Ethical Impact(s)/Issues(s)
