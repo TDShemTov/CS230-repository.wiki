@@ -1,7 +1,7 @@
 
-# 1. EcoDrive 
+# 1.A EcoDrive 
 
-# 1 .B Long-Term Vision
+# 1.B Long-Term Vision
 
 ## 1.B.1 Goals
 With EcoDrive, we strive to improve people's driving experience while pushing for a healthier environment with fewer emissions. By tailoring a car's performance to individual driving patterns, our AI system learns how to optimize the vehicle, resulting in reduced fuel consumption, extended vehicle lifespan, and lower emissions. We collaborate with car manufacturers and environmental agencies to ensure our technology contributes to emissions reductions and improves industry standards. EcoDrive is committed to creating intelligent, greener driving goals for both individuals and the planet.
