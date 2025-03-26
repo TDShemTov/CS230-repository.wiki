@@ -128,8 +128,13 @@ Main Ethical Concerns:
 • AI Bias and Fairness: If not properly trained, the AI may be less effective for certain vehicle models, creating an accuracy disparity.
 • Automaker Compliance Resistance: Some manufacturers may attempt to manipulate emissions data to avoid regulatory penalties.
 • Consumer Trust Issues: Drivers may be concerned about how their data is stored and shared with third parties.
-Ethical Impact Risk Table
 
+Ethical Impact Risk Table
+| Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+| --------------- | --------------- | --------------- | --------------- |
+| Automakers | high | low | High |
+| Vehicle Owners | Low | high | Mid |
+| Regulatory Bodies | low | low | mid |
 
 ## 1.C.3.4 Ethical Safeguards
 To mitigate these risks, EcoDrive will implement the following safeguards:
