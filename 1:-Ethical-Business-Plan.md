@@ -48,6 +48,13 @@ This feedback will guide our improvements during our first year, helping us achi
 Finally, to promote engagement and financial accessibility, we will introduce incentive programs for both new and existing users. This will include referral codes, social media campaigns, and interactive app features such as performance reports and usage milestones. Users may receive rewards like free subscription months, early access to new features, or discounts for sharing anonymized data that improves EcoDrive’s performance. By combining these efforts, we aim to maintain strong customer engagement and demonstrate consistent improvements in vehicle performance, emissions reduction, and user satisfaction.
 
 ## 1.C.1.3 Ethical Impact(s)/Issues(s)
+
+| Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+| --------------- | --------------- | --------------- | --------------- |
+| Users | Mid | High | Mid |
+| Environmental Agencies | Low | Low | Mid |
+| Car Manufacturers | High | Mid | Low |
+
 **Users:** As stakeholders, users face a moderate financial risk since the $40 monthly subscription fee could pose a burden for some individuals over time. While this fee may seem manageable, it could still limit accessibility for those with tighter budgets. Privacy risks for users are high since our system actively monitors driving patterns. While we don’t track extremely personal data, fine-tuning driving habits still requires consistent observation. As for conflicting interests, users fall in the middle. Users mostly prefer stability and safety over rapid feature updates. Some may also prioritize privacy, which could limit EcoDrive’s ability to improve its system or add certain features. Ensuring privacy concerns are being handled and keeping intuitive systems will reduce users’ mistrust.
 
 **Environmental Agencies:** Environmental agencies such as the EPA face minimal financial risk since they are not required to invest heavily to monitor EcoDrive’s product. EcoDrive will provide transparent reports and support third-party testing to ensure data integrity. Privacy risk is also low since these agencies mainly rely on anonymized data rather than personal information. However, conflicting interests are moderate, environmental agencies might push for stricter data transparency standards, which could increase EcoDrive's workload and slow product updates. Still, partnering with these agencies will allow us to develop better environmental policies in the long run.
