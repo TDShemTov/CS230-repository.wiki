@@ -102,6 +102,59 @@ Engineers. The last affected would be engineers due to this app they would have 
 
 
 ## 1.C.3.1 Objective and Key Result
+
+Objective: Enhance real-time emissions tracking and ensure compliance with environmental
+regulations.
+Key Results:
+• Develop an AI-powered emissions tracking system with 95% accuracy in detecting real-
+time emission levels.
+• Implement a self-monitoring feature that flags regulatory violations and generates
+compliance reports for automakers and government agencies.
+• Reduce carbon emissions by 20% among vehicles using EcoDrive technology within the
+first year.
+• Secure 30% manufacturer adoption within the first two years through strategic industry
+partnerships.
+
 ## 1.C.3.2 Metric(s) with Experiment(s)
+
+To measure the effectiveness of EcoDrive’s system, we will conduct a series of testing and
+evaluation experiments:
+• Accuracy Testing: Compare EcoDrive’s real-time emissions data with lab-grade
+measurement tools to maintain a 95% accuracy rate.
+• Manufacturer Adoption Rate: Monitor the number of automakers integrating
+EcoDrive into their vehicles through quarterly reports.
+• Customer Feedback Surveys: Conduct quarterly surveys to gauge user satisfaction
+and ease of adoption.
+• Regulatory Compliance Monitoring: Submit emissions data to environmental regulatory
+agencies biannually to ensure adherence to policies.
+• AI Model Refinement: Continuously train EcoDrive’s machine learning models with
+real-world driving data to improve efficiency.
+
 ## 1.C.3.3 Ethical Impact(s)/Issues(s)
+
+While EcoDrive promotes sustainability, it also introduces potential ethical challenges that must
+be addressed.
+Main Ethical Concerns:
+• Data Privacy Risks: The system tracks real-time driving data, raising concerns about user
+surveillance and data protection.
+• AI Bias and Fairness: If not properly trained, the AI may be less effective for certain
+vehicle models, creating an accuracy disparity.
+• Automaker Compliance Resistance: Some manufacturers may attempt to manipulate
+emissions data to avoid regulatory penalties.
+• Consumer Trust Issues: Drivers may be concerned about how their data is stored and
+shared with third parties.
+Ethical Impact Risk Table
+
+
 ## 1.C.3.4 Ethical Safeguards
+To mitigate these risks, EcoDrive will implement the following safeguards:
+• Strong Data Security Measures: All emissions data will be encrypted and anonymized to
+protect user privacy.
+• Transparent Data-Sharing Policies: Automakers must sign clear data-use agreements to
+prevent data manipulation.
+• AI Bias Audits: Conduct third-party reviews of EcoDrive’s AI models to ensure fair and
+unbiased emissions tracking.
+• User Data Control: Vehicle owners will have the option to opt-in or opt-out of sharing
+their emissions data with third parties.
+By implementing these safeguards, EcoDrive ensures a responsible, fair, and effective emissions
+monitoring system for all stakeholders
