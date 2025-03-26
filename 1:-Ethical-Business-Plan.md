@@ -132,7 +132,7 @@ Main Ethical Concerns:
 Ethical Impact Risk Table
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
 | --------------- | --------------- | --------------- | --------------- |
-| Automakers | high | Low | High |
+| Automakers | High | Low | High |
 | Vehicle Owners | Low | High | Mid |
 | Regulatory Bodies | Low | Low | Mid |
 
