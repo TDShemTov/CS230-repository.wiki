@@ -132,9 +132,9 @@ Main Ethical Concerns:
 Ethical Impact Risk Table
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
 | --------------- | --------------- | --------------- | --------------- |
-| Automakers | high | low | High |
-| Vehicle Owners | Low | high | Mid |
-| Regulatory Bodies | low | low | mid |
+| Automakers | high | Low | High |
+| Vehicle Owners | Low | High | Mid |
+| Regulatory Bodies | Low | Low | Mid |
 
 ## 1.C.3.4 Ethical Safeguards
 To mitigate these risks, EcoDrive will implement the following safeguards:
