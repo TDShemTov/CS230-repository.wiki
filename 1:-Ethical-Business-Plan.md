@@ -1,7 +1,7 @@
 
-# 1.A EcoDrive 
+# 1.An EcoDrive 
 
-# 1.B Long-Term Vision
+# 1. B Long-Term Vision
 
 ## 1.B.1 Goals
 With EcoDrive, we strive to improve people's driving experience while pushing for a healthier environment with fewer emissions. By tailoring a car's performance to individual driving patterns, our AI system learns how to optimize the vehicle, resulting in reduced fuel consumption, extended vehicle lifespan, and lower emissions. We collaborate with car manufacturers and environmental agencies to ensure our technology contributes to emissions reductions and improves industry standards. EcoDrive is committed to creating intelligent, greener driving goals for both individuals and the planet.
@@ -62,9 +62,36 @@ In terms of usability, we’ll hire a team of designers to make sure the app’s
 For privacy, we want users to have complete control over their personal information. They can choose to keep their data private or share it with us, with full transparency about how it will be used, whether for immediate changes or long-term improvements. To safeguard against any data breaches, all shared information will be securely stored locally, and if users decide to share, it will be anonymized in a cloud database, making it untraceable to any individual. To be more precise, anonymity means that there will be no name or specific driving routes the user has driven. We will store functional habits, period of being a member, general geography, and car type. Alongside this, we prioritize clear and informed consent. Users will be fully aware of what data is being collected and how it will be utilized, and they can withdraw consent at any time without disrupting their experience. As data privacy is an important ethical issue, we would minimize the amount of data collected to only the necessary amount to make changes that benefit the users.
 
 ## 1.C.2.1 Objective and Key Result
+One main objective of our company is to help companies follow environmental and regulatory practices. One way we would like to make sure that happens is to have seamless integration of our system in both the manufacturing and when it goes to the customer they also have the system in their car. The second way will be working heavily with the EPA and other government agencies. The main reason this will help is because as we compare different designs of different vehicles, we can see what makes certain cars more efficient and what makes other vehicles obsolete. This can help our programmers make our app pick up on these differences to help make our system more accurate. 
 ## 1.C.2.2 Metric(s) with Experiment(s)
+To ensure that manufacturers are staying within guidelines we will submit all findings of our testing. Some of the tests we will run are having the cars run without systems to keep track of all of the emissions of each car that is being manipulated.  We will work with the top 10 car manufacturer in the U.S. to test their cars and see what they can handle. Our goal is to catch upwards of 20-30% of the difference compared to other current ways of measuring emissions. Some of our tests will include 
+
+Running test: We will have multiple vehicles and multiple stages of testing on the same motor while it's running 
+Randomized batch checks; for every 500 units that have our unit will receive an additional set of screenings to ensure quality
+
+Materials testing: we will test different materials that different manufacturers use to attempt to find the most fuel and emissions-efficient way to build vehicles
+
+Coharbting evidence: we will strive to share all our data with government agencies to help make sure that every party involved is staying within regulations. For every 20 tests we complete they 
+will be sent to government servers.
+
+Driver patterns and usage; When a customer receives a car that has one of our plug-ins we will offer a consent form to collect their driving patterns. To see different variables that will hopefully give our app more range on what it can do If they don't consent we will collect their information. 
+
+To get to our goals of ensuring car manufacturers are following environmental and regulatory practices we must extensively test cars. We will work heavily with the EPA or other government agencies. To encourage car manufacturers to work with us more, the EPA can offer tax reductions.  As we conduct all of our testing and work alongside the manufacturer all the data we collect will be shared with the EPA or any other government agency. We want to work closely with the EPA to ensure that all rules and regulations are being followed as closely as they can be.  We also want to have our customers become a good source of information. We plan to have different cars run with and without our systems to see if we can see a visible difference in efficiency if there is we want to collect that data to see where we went right. If no or did worse we would also collect that data to see where it was wrong to fix and correct any issues. As we test more and more we will see a difference in the quality and efficiency of different motors we also on top of the emissions data will collect data about the materials used to make the cars to see if they are better to code and to see what makes them better. We want to see if the material plays in major role in how much emissions a vehicle releases. Once it comes onto the show floor and a customer purchases a vehicle with our plugin we will present a consent form if they consent we will collect driver information. The reason we are doing this is to see how effective the plug-in is. We want to provide different variables to create more range based on different exercises. 
+
 ## 1.C.2.3 Ethical Impact(s)/Issues(s)
+
+To ensure we are staying within the environmental safety requirements we will submit our data and research to the U.S. entity that influences emissions and any agencies that also regulate safe data every three months with the hope that if we make any accidents they can be fixed. Another way we will try to follow the government is going to be an energy allotment for our server rooms. In many industries that require many servers to thrive, they also use a lot of power. Our company wants to follow every rule that has to do with the environment.  So we will also make sure to use more energy-efficient servers. The table above shows the affected parties due to this plug-in. 
+
+
+Car Manufacturers: For starters, car manufacturers will be taking over all the biggest risks due to two reasons one being that if this app shows they aren't following regulations that can cost them lots of money and possibly fines. Second would be the fact that we would have engineering information that can be considered trade secrets if we are testing on cars that have yet to be released.
+
+Customers; Another affected party will be the customers themselves. The main concern for the customer will be privacy, If somehow a data leak happened this would reveal many people's driving records and driving patterns. The damage would be minimal and wouldn't affect their day-to-day life at all. 
+
+Engineers. The last affected would be engineers due to this app they would have a high conflicting interest due to them having to make more carbon-efficient cars. Which can put more pressure on them to make newer cleaner systems, 
+
 ## 1.C.2.4 Ethical Safeguards
+
+ One of the biggest safeguards this company will have is legal compliance as this company will be heavily involved with government agencies such as the EPA. We will also enact informed consent forms from every affected party.  To ensure that these practices are both respected and followed we will have quality reports to the EPA, and enact a see-something-something policy in which if any misuse of the company is seen there can and will be any relation for reporters. 
 
 
 ## 1.C.3.1 Objective and Key Result
