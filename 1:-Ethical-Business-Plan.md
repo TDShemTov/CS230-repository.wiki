@@ -173,6 +173,11 @@ Your safety and your vehicle’s security come first. We design everything with 
 ## 1. Jensen Huang 
 The co-founder and CEO of NVIDIA, a leader in AI hardware. Under his leadership, NVIDIA changed GPUs into the backbone of modern AI. His in-depth knowledge of how hardware and software work together will help EcoDrive build strong partnerships with chipmakers and make sure our technology runs smoothly on the next generation of in-car computing systems.
 
+#2 Dr. Ardalan Vahidi 
+ Dr. Ardalan Vahidi is a prominent mechanical engineering professor at Clemson University, celebrated for his groundbreaking contributions to optimal control, energy-efficient transportation, and connected automated vehicles. His research is centered on creating sophisticated control and estimation algorithms that greatly improve vehicle energy efficiency. His partnerships with leading manufacturers such as BMW, Ford, and Cummins have resulted in practical demonstrations that achieve energy savings of up to 30% in vehicles. Dr. Vahidi's knowledge is perfectly aligned with EcoDrive's goals, providing essential insights into the application of AI-driven optimization methods to enhance fuel efficiency and minimize emissions. His background in real-time optimization and vehicle connectivity can inform the advancement of EcoDrive's adaptive systems, ensuring they provide significant environmental advantages.
+
+#3 Dr. Hanan Al Haddi 
+Dr. Hanan Al Haddi serves as a Research Professor at New York University, where he specializes in artificial intelligence and robotics. His primary focus is on the application of AI to practical engineering challenges, especially within the automotive industry. Dr. Al Haddi has participated in numerous projects that investigate the convergence of AI and automotive technologies, with an emphasis on improving vehicle performance and efficiency through smart systems. His research plays a significant role in creating innovative solutions that tackle issues in the automotive sector, in line with EcoDrive's goal of enhancing vehicle performance and minimizing emissions.
 
 # References
 1. U.S. Department of Justice, "U.S. v. Volkswagen", U.S. Department of Justice, November, 2016.
@@ -184,3 +189,8 @@ The co-founder and CEO of NVIDIA, a leader in AI hardware. Under his leadership,
 4. Association for Computing Machinery (ACM), “ACM Code of Ethics and Professional Conduct”, ACM, June,2018.
 
 5. U.S. Department of Justice, “IAV GmbH to Pay $35 Million Criminal Fine in Guilty Plea for Its Role in Volkswagen AG Emissions Fraud”, U.S. Department of Justice, December 2018.
+
+6. Vahidi, A. (n.d.). Ardalan Vahidi. Clemson University. Retrieved April 23, 2025, from https://www.clemson.edu/cecas/departments/me/people/faculty/vahidi.html
+
+7. Vahidi, A. (n.d.). Ardalan Vahidi. Clemson University. Retrieved April 23, 2025, from https://cecas.clemson.edu/~avahidi/
+
