@@ -157,6 +157,18 @@ By implementing these safeguards, EcoDrive ensures a responsible, fair, and effe
 
 # 3. B Long-Term Vision
 ## 3.A. Core Items
+### 1.
+Fairness and Non-Discrimination: At EcoDrive, we’re serious about making sure our AI systems treat everyone fairly. That means checking how our tech works for people from all kinds of backgrounds—different ages, genders, income levels, and locations—and making sure it performs well across different car types. We’ll have outside experts check our systems for bias every few months, and if something’s off, we’ll fix it and post what we’re doing to stay transparent and build trust.
+
+### 2.
+Privacy and Data Protection: We know driving data is personal, so we only collect what we need to help optimize your experience in real time—like basic car data and anonymous performance info. We never take names, addresses, or trip histories off your device unless you say it’s okay (and you can change your mind anytime). Your data is locked down with strong encryption, and we run regular security checks to keep everything safe.
+
+### 3.
+Transparency and Explainability: We want you to know what our AI is doing and why. That’s why our app includes a simple dashboard that explains every suggestion it makes, using clear language and showing which data points influenced the decision. Every quarter, we’ll release a report on how the system’s doing, what updates were made, and any ethical issues we ran into—along with a glossary so anyone can understand the details.
+
+### 4.
+Security and Resilience: Your safety and your vehicle’s security come first. We design everything with cybersecurity in mind right from the start. Before we release any update, outside security pros will test it for weaknesses. If there’s ever a serious issue, we’ll let you know within 72 hours and tell you exactly what steps to take to stay protected.
+
 ## 3.B. Board
 
 # References
