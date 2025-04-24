@@ -154,10 +154,14 @@ By implementing these safeguards, EcoDrive ensures a responsible, fair, and effe
 # References
 1. U.S. Department of Justice, "U.S. v. Volkswagen", U.S. Department of Justice, November,
 2016.
+
 2. U.S. EPA, “Volkswagen Clean Air Act Civil Settlement”, U.S. EPA, February 2019.
+
 3. J. Chu, “Study quantifies US health impacts of Volkswagen emissions defeat devices”, MIT,
 June 2024.
+
 4. Association for Computing Machinery (ACM), “ACM Code of Ethics and Professional
 Conduct”, ACM, June,2018.
+
 5. U.S. Department of Justice, “IAV GmbH to Pay $35 Million Criminal Fine in Guilty Plea for
 Its Role in Volkswagen AG Emissions Fraud”, U.S. Department of Justice, December 2018.
