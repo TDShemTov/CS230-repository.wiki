@@ -150,6 +150,14 @@ To mitigate these risks, EcoDrive will implement the following safeguards:
 • User Data Control: Vehicle owners will have the option to opt-in or opt-out of sharing their emissions data with third parties.
 By implementing these safeguards, EcoDrive ensures a responsible, fair, and effective emissions monitoring system for all stakeholders
 
+# 2: Cultural Policy
+## 2.A. Core Values
+## 2.B. Motivation
+## 2.C. Motivation
+
+# 3. B Long-Term Vision
+## 3.A. Core Items
+## 3.B. Board
 
 # References
 1. U.S. Department of Justice, "U.S. v. Volkswagen", U.S. Department of Justice, November, 2016.
