@@ -149,3 +149,15 @@ To mitigate these risks, EcoDrive will implement the following safeguards:
 • AI Bias Audits: Conduct third-party reviews of EcoDrive’s AI models to ensure fair and unbiased emissions tracking.
 • User Data Control: Vehicle owners will have the option to opt-in or opt-out of sharing their emissions data with third parties.
 By implementing these safeguards, EcoDrive ensures a responsible, fair, and effective emissions monitoring system for all stakeholders
+
+
+# References
+1. U.S. Department of Justice, "U.S. v. Volkswagen", U.S. Department of Justice, November,
+2016.
+2. U.S. EPA, “Volkswagen Clean Air Act Civil Settlement”, U.S. EPA, February 2019.
+3. J. Chu, “Study quantifies US health impacts of Volkswagen emissions defeat devices”, MIT,
+June 2024.
+4. Association for Computing Machinery (ACM), “ACM Code of Ethics and Professional
+Conduct”, ACM, June,2018.
+5. U.S. Department of Justice, “IAV GmbH to Pay $35 Million Criminal Fine in Guilty Plea for
+Its Role in Volkswagen AG Emissions Fraud”, U.S. Department of Justice, December 2018.
