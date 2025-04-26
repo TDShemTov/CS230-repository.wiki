@@ -205,7 +205,8 @@ Dr. Hanan Al Haddi serves as a Research Professor at New York University, where 
 
 5. U.S. Department of Justice, “IAV GmbH to Pay $35 Million Criminal Fine in Guilty Plea for Its Role in Volkswagen AG Emissions Fraud”, U.S. Department of Justice, December 2018.
 
-6. Vahidi, A. (n.d.). Ardalan Vahidi. Clemson University. Retrieved April 23, 2025, from https://www.clemson.edu/cecas/departments/me/people/faculty/vahidi.html
+6. Vahidi, A., "Ardalan Vahidi", Clemson University, April 23, 2025.
 
+7. Al Haddi, H., "Dr. Hanan Al Haddi", New York University, April 23, 2025.
 
 
