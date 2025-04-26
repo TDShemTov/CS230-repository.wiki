@@ -195,7 +195,7 @@ Dr. Ardalan Vahidi is a prominent mechanical engineering professor at Clemson Un
 Dr. Hanan Al Haddi serves as a Research Professor at New York University, where he specializes in artificial intelligence and robotics. His primary focus is on the application of AI to practical engineering challenges, especially within the automotive industry. Dr. Al Haddi has participated in numerous projects that investigate the convergence of AI and automotive technologies, with an emphasis on improving vehicle performance and efficiency through smart systems. His research plays a significant role in creating innovative solutions that tackle issues in the automotive sector, in line with EcoDrive's goal of enhancing vehicle performance and minimizing emissions.
 
 # 4. YouTube Presentation + URLs
--[Click here to view our PDF Report](https://github.com/TDShemTov/CS230-repository/raw/main/CS230%20-%20Group%203%20-%20Entrepreneur%2BEthics%20Submission.pdf)
+- [Click here to view our PDF Report](https://github.com/TDShemTov/CS230-repository/raw/main/CS230%20-%20Group%203%20-%20Entrepreneur%2BEthics%20Submission.pdf)
 - [YouTube Presentation](https://youtu.be/uVEacbyuqxY)
 - [MP4 Video (Google Drive)](https://drive.google.com/file/d/1hw7MLMOfuJn09p1fs6nQTD24kaCM5GKx/view?usp=sharing)
 
