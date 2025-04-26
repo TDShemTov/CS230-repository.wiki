@@ -167,7 +167,7 @@ What drives us at EcoDrive is a love for innovation that improves lives. We are 
 But we also have fears that shape our company culture in meaningful ways. We fear compromising user trust by failing to protect their data or falling short on ethical transparency. We fear becoming just another tech company chasing profits instead of prioritizing people and the planet. And we fear that without proactive innovation and strong safeguards, well-meaning technology can cause harm. These fears don’t paralyze us they keep us grounded. They push us to build robust ethical frameworks, maintain accountability, and remain vigilant against mission drift. Our love for meaningful impact and our fear of misuse form a balanced, responsible foundation for our cultural identity.
 
 
-## 2.C. Motivation
+## 2.C. Summary
 Smart, Ethical, Green, Transparent and Inclusive.
 
 # 3. B Long-Term Vision
