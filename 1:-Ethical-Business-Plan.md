@@ -207,5 +207,5 @@ Dr. Hanan Al Haddi serves as a Research Professor at New York University, where 
 
 6. Vahidi, A. (n.d.). Ardalan Vahidi. Clemson University. Retrieved April 23, 2025, from https://www.clemson.edu/cecas/departments/me/people/faculty/vahidi.html
 
-7. Vahidi, A. (n.d.). Ardalan Vahidi. Clemson University. Retrieved April 23, 2025, from https://cecas.clemson.edu/~avahidi/
+
 
